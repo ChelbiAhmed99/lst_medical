@@ -1,0 +1,15 @@
+names:
+  0: douleur
+  1: fievre
+  2: infirmiere
+  3: vertige
+  4: essoufflement
+  5: vomissement
+  6: nausee
+  7: fatigue
+  8: aide
+nc: 9
+path: /home/choubi/Desktop/lst_project_Mariem/lst_dataset
+test: images/test
+train: images/train
+val: images/val
